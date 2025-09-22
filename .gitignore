@@ -1,0 +1,90 @@
+# Configurazione con credenziali sensibili
+config.py
+
+# File Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Logging
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# File temporanei
+temp_images/
+temp/
+.tmp/
+
+# Immagini temporanee
+*.tmp.jpg
+*.tmp.png
+*.tmp.gif
+
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Backup files
+*.bak
+*.backup
+_backup*/
+
+# OS generated files
+.directory
+.fuse_hidden*
+.nfs*
+
+# Amazon API cache
+.amazon_cache/
+
+# Test files
+test_*
+tests/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json

@@ -1,0 +1,24 @@
+# Bot Telegram Passione2RuoteRacing - Dipendenze
+# Versione compatibile con Python 3.13 - downgrade a 13.7 per compatibilità
+
+# Dipendenza principale del bot Telegram (versione sincrona compatibile)
+python-telegram-bot==13.15
+
+# HTTP requests per download immagini e API calls
+requests>=2.25.1
+
+# Elaborazione immagini
+Pillow>=8.0.0
+
+# Dipendenze per Amazon API (paapi5-python-sdk locale)
+# urllib3 < 2.0 per compatibilità con python-telegram-bot 13.7
+urllib3>=1.26.5,<2.0
+six>=1.15.0
+certifi>=2020.12.5
+python-dateutil>=2.8.2
+
+# Elaborazione JSON
+simplejson>=3.17.5
+
+# Per compatibilità Python 3.13 (imghdr rimosso)
+# Installazione locale paapi5-python-sdk dalla cartella locale
